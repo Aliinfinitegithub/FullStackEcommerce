@@ -1,0 +1,242 @@
+/* ================================
+   Hero Section
+================================ */
+.hero-area {
+  margin-bottom: 40px;
+}
+
+.hero-caption2 h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.breadcrumb {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+.breadcrumb-item a {
+  color: #666;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-item a:hover {
+  color: #ff6f61;
+}
+
+/* ================================
+   Product Grid & Card
+================================ */
+.properties {
+  margin-bottom: 25px;
+}
+
+.properties-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.properties-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Product Image */
+.properties-img {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 220px; /* Fixed height for all cards */
+}
+
+.properties-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures images fit the box uniformly */
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.properties-card:hover .properties-img img {
+  transform: scale(1.05);
+}
+
+/* Social Icons Overlay */
+.socal_icon {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.properties-card:hover .socal_icon {
+  opacity: 1;
+}
+
+.socal_icon a {
+  background: #fff;
+  border-radius: 50%;
+  padding: 8px;
+  color: #444;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.socal_icon a:hover {
+  background: #ff6f61;
+  color: #fff;
+}
+
+/* Product Content */
+.properties-caption2 {
+  background-color: #fff;
+  padding: 15px 12px;
+  text-align: center;
+  border-top: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.properties-caption2 h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+  height: 40px;
+  overflow: hidden;
+}
+
+.properties-caption2 h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.properties-caption2 h3 a:hover {
+  color: #ff6f61;
+}
+
+.properties-caption2 p {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 10px;
+  height: 40px;
+  overflow: hidden;
+}
+
+.properties-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Price */
+.price span {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ff6f61;
+}
+
+.price span span {
+  text-decoration: line-through;
+  font-weight: 400;
+  color: #999;
+  margin-left: 8px;
+}
+
+/* ================================
+   Sidebar Filters
+================================ */
+.sidebar-filters {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.filter-box {
+  margin-bottom: 25px;
+}
+
+.filter-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+/* Select dropdown */
+.filter-box select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: border 0.3s ease;
+}
+
+.filter-box select:focus {
+  border-color: #ff6f61;
+  outline: none;
+}
+
+/* Price Range */
+.price-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price-range input {
+  width: 48%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* Checkbox */
+.filter-box label {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.filter-box input[type="checkbox"] {
+  accent-color: #ff6f61;
+}
+
+/* ================================
+   Responsive
+================================ */
+@media (max-width: 992px) {
+  .sidebar-filters {
+    max-width: 100%;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .properties-footer {
+    justify-content: center;
+  }
+  .sidebar-filters {
+    margin-bottom: 30px;
+  }
+}

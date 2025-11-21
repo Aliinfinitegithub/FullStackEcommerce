@@ -1,0 +1,142 @@
+/* Product Card Bottom Styling */
+.properties-caption2 {
+  background-color: #ffffff; /* white background */
+  padding: 15px 10px;
+  text-align: center;
+  border-top: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.properties-caption2 h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  height: 40px; /* keeps titles aligned */
+  overflow: hidden;
+}
+
+.properties-caption2 h3 a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.properties-caption2 h3 a:hover {
+  color: #ff6f61; /* accent color on hover */
+}
+
+.properties-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.price span {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff6f61; /* current price */
+}
+
+.price span span {
+  text-decoration: line-through;
+  font-weight: 400;
+  color: #999; /* old price */
+  margin-left: 8px;
+}
+
+.properties-card:hover .properties-caption2 {
+  background-color: #f8f8f8; /* subtle hover effect */
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Social icons inside the footer if needed */
+.socal_icon a {
+  color: #666;
+  margin: 0 5px;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.socal_icon a:hover {
+  color: #ff6f61;
+}
+
+.sidebar-filters {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.filter-box {
+  margin-bottom: 25px;
+}
+
+.filter-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Select boxes */
+.filter-box select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.filter-box select:focus {
+  border-color: #f9d342;
+  outline: none;
+}
+
+/* Price Range */
+.price-range {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price-range input {
+  width: 45%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+/* Checkbox */
+.filter-box label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.filter-box input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #f9d342;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .sidebar-filters {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar-filters {
+    margin-bottom: 30px;
+  }
+}

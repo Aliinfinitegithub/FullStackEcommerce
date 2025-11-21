@@ -1,0 +1,325 @@
+/* ------------------ Base & Layout ------------------ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.admin-container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ------------------ Sidebar ------------------ */
+.sidebar {
+  width: 250px;
+  background-color: #1e293b;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.sidebar h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #cbd5e1;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background-color: #334155;
+  color: #fff;
+}
+
+.sidebar .icon {
+  font-size: 18px;
+}
+
+/* ------------------ Main Content ------------------ */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* ------------------ Topbar ------------------ */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.topbar h2 {
+  font-size: 1.5rem;
+  color: #111827;
+}
+
+.logout-btn {
+  background-color: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
+
+/* ------------------ Add Product Button ------------------ */
+.add-btn {
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: #1565c0;
+}
+
+/* ------------------ Products Table ------------------ */
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  min-width: 700px;
+}
+
+.products-table th,
+.products-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.products-table th {
+  background-color: #f3f4f6;
+  font-weight: 700;
+}
+
+.products-table tr:nth-child(odd) {
+  background-color: #f9fafb;
+}
+
+.products-table tr:hover {
+  background-color: #e0f2fe;
+}
+
+/* ------------------ Action Buttons ------------------ */
+button.edit-btn,
+button.delete-btn,
+button.preview-btn,
+button.publish-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  margin: 2px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.edit-btn {
+  background-color: #fbbf24;
+  color: #111827;
+}
+
+.edit-btn:hover {
+  background-color: #f59e0b;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
+
+.preview-btn {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.preview-btn:hover {
+  background-color: #2563eb;
+}
+
+.publish-btn {
+  background-color: #22c55e;
+  color: #fff;
+}
+
+.publish-btn:hover {
+  background-color: #16a34a;
+}
+
+/* ------------------ Add/Edit Product Dialog ------------------ */
+.product-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.product-dialog {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 500px;
+  max-width: 90%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  animation: fadeIn 0.3s ease;
+}
+
+.product-dialog h2 {
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  color: #111827;
+}
+
+.product-dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.product-dialog input,
+.product-dialog select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+}
+
+.product-dialog input:focus,
+.product-dialog select:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+.product-dialog-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.product-dialog-buttons button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.product-dialog-buttons .cancel-btn {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.product-dialog-buttons .cancel-btn:hover {
+  background-color: #d1d5db;
+}
+
+.product-dialog-buttons .save-btn {
+  background-color: #1976d2;
+  color: #fff;
+}
+
+.product-dialog-buttons .save-btn:hover {
+  background-color: #1565c0;
+}
+
+/* ------------------ Images ------------------ */
+.products-table img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* ------------------ Animations ------------------ */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ------------------ Responsive ------------------ */
+@media (max-width: 1024px) {
+  .sidebar { width: 200px; }
+  .product-dialog { width: 400px; }
+  .products-table { min-width: 600px; }
+}
+
+@media (max-width: 768px) {
+  .admin-container { flex-direction: column; }
+  .sidebar { width: 100%; flex-direction: row; padding: 10px; overflow-x: auto; }
+  .sidebar ul { flex-direction: row; gap: 5px; }
+  .main-content { padding: 15px; }
+  .topbar { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .add-btn { width: 100%; }
+  .product-dialog { width: 90%; }
+}
+
+@media (max-width: 480px) {
+  .sidebar li { font-size: 0.85rem; padding: 6px 8px; }
+  .products-table { min-width: 500px; }
+  .product-dialog input { font-size: 0.9rem; }
+  .product-dialog-buttons button { padding: 6px 12px; }
+}

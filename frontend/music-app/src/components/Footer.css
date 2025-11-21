@@ -1,0 +1,144 @@
+.footer {
+  color: #fff;
+  background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+    url("../assets/footer-bg.jpg") center/cover no-repeat;
+}
+
+.footer-wrapper {
+  padding-top: 50px;
+}
+
+/* Subscribe Area */
+.subscribe-area {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 30px 0;
+}
+
+.subscribe-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.subscribe-caption h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.subscribe-caption p {
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.subscribe-form form {
+  display: flex;
+  gap: 10px;
+}
+
+.subscribe-form input {
+  width: 500px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.subscribe-btn {
+  padding: 10px 20px;
+  background: #ff4a57;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.subscribe-btn:hover {
+  background: #e63946;
+}
+
+.footer-social a {
+  margin-left: 12px;
+  font-size: 1.2rem;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ff4a57;
+}
+
+/* Footer Links */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  padding: 40px 0;
+}
+
+.footer-logo {
+  width: 150px;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 8px;
+}
+
+.footer-col ul li a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ff4a57;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.9rem;
+}
+
+.footer-bottom a {
+  color: #ff4a57;
+  text-decoration: none;
+}
+
+.footer-bottom .heart {
+  color: red;
+  margin: 0 5px;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .subscribe-row {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .subscribe-form form {
+    width: 100%;
+  }
+
+  .subscribe-form input {
+    flex: none;
+    width: 70%;
+  }
+}

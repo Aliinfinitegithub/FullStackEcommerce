@@ -1,0 +1,996 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\apex\\source\\repos\\ECommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\contactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\contactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\apex\\Desktop\\New folder (2)\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\ecommerce.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\ecommerce.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\chatsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\chatsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\chatmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\chatmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\hubs\\orderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\hubs\\orderhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\orderrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\orderitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\orderitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\updateorderstatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\updateorderstatusrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250925114817_addmessagetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250925114817_addmessagetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250916064632_addstatustoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250916064632_addstatustoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250913072611_uhfuyfy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250913072611_uhfuyfy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\cartitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\cartitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\signuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\signuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250902091920_initialcrkvjner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250902091920_initialcrkvjner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250913070050_updateproductmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250913070050_updateproductmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250919064616_updatecategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250919064616_updatecategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250925121446_addchatsessionandmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250925121446_addchatsessionandmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20250925115422_addchatsessionsupport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20250925115422_addchatsessionsupport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251001083758_addordercolumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251001083758_addordercolumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251003124338_addchattables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251003124338_addchattables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251003094559_updateordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251003094559_updateordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251003082741_addextraorderfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251003082741_addextraorderfields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251003072924_renametotaltototalprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251003072924_renametotaltototalprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251003071312_addtotalandcreatedattoorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251003071312_addtotalandcreatedattoorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|c:\\users\\apex\\source\\repos\\ecommerce\\ecommerce\\migrations\\20251115093210_createcontacttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B65718C-1624-4989-BCB4-2BC6419A1801}|ECommerce\\ECommerce.csproj|solutionrelative:ecommerce\\migrations\\20251115093210_createcontacttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:00:13.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ECommerce\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAuwBYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T07:25:11.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:29:52.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContactDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\ContactDto.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\ContactDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\ContactDto.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\ContactDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:28:40.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Program.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Program.cs",
+              "RelativeToolTip": "ECommerce\\Program.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAJ4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:58:24.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerce\\appsettings.json",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\appsettings.json",
+              "RelativeToolTip": "ECommerce\\appsettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T11:04:19.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T06:41:58.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\Contact.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Contact.cs",
+              "RelativeToolTip": "ECommerce\\Models\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:27:28.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20251115093210_CreateContactTable.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251115093210_CreateContactTable.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251115093210_CreateContactTable.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251115093210_CreateContactTable.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251115093210_CreateContactTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:32:10.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAYwJkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:12:29.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "web.config",
+              "DocumentMoniker": "C:\\Users\\apex\\Desktop\\New folder (2)\\web.config",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\New folder (2)\\web.config",
+              "ToolTip": "C:\\Users\\apex\\Desktop\\New folder (2)\\web.config",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\New folder (2)\\web.config",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-13T07:16:33.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:52:12.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "ECommerce\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T11:07:22.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAywAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:01:08.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Order.cs",
+              "RelativeToolTip": "ECommerce\\Models\\Order.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwDIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:14:55.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ECommerce.http",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\ECommerce.http",
+              "RelativeDocumentMoniker": "ECommerce\\ECommerce.http",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\ECommerce.http",
+              "RelativeToolTip": "ECommerce\\ECommerce.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-13T07:22:19.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\PaymentsController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:00:12.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\SmtpSettings.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\SmtpSettings.cs",
+              "RelativeToolTip": "ECommerce\\Models\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T10:20:09.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "ECommerce\\services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\services\\IEmailService.cs",
+              "RelativeToolTip": "ECommerce\\services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T10:47:03.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\services\\EmailService.cs",
+              "RelativeDocumentMoniker": "ECommerce\\services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\services\\EmailService.cs",
+              "RelativeToolTip": "ECommerce\\services\\EmailService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAYwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:40:48.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20251003124338_AddChatTables.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003124338_AddChatTables.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251003124338_AddChatTables.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003124338_AddChatTables.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251003124338_AddChatTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T12:43:38.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ChatMessageDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\ChatMessageDto.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\ChatMessageDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\ChatMessageDto.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\ChatMessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T10:49:46.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\ChatMessage.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\ChatMessage.cs",
+              "RelativeToolTip": "ECommerce\\Models\\ChatMessage.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:58:15.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChatSession.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\ChatSession.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\ChatSession.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\ChatSession.cs",
+              "RelativeToolTip": "ECommerce\\Models\\ChatSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:18:22.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderHub.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Hubs\\OrderHub.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Hubs\\OrderHub.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Hubs\\OrderHub.cs",
+              "RelativeToolTip": "ECommerce\\Hubs\\OrderHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:16:29.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:13:15.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\OrderItemDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderItemDto.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:46:29.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "20251003094559_UpdateOrderModel.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003094559_UpdateOrderModel.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251003094559_UpdateOrderModel.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003094559_UpdateOrderModel.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251003094559_UpdateOrderModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T09:45:59.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20251003082741_AddExtraOrderFields.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003082741_AddExtraOrderFields.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251003082741_AddExtraOrderFields.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003082741_AddExtraOrderFields.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251003082741_AddExtraOrderFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:27:41.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderRequest.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderRequest.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\OrderRequest.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderRequest.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\OrderRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:22:34.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderItemResponse.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderItemResponse.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\OrderItemResponse.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderItemResponse.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\OrderItemResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:23:53.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\OrderItem.cs",
+              "RelativeToolTip": "ECommerce\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:18:12.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Review.cs",
+              "RelativeToolTip": "ECommerce\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:53:04.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\ProductCreateDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\ProductCreateDto.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:54:30.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Product.cs",
+              "RelativeToolTip": "ECommerce\\Models\\Product.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T08:09:26.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Payment.cs",
+              "RelativeToolTip": "ECommerce\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:19:26.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20251003072924_RenameTotalToTotalPrice.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003072924_RenameTotalToTotalPrice.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251003072924_RenameTotalToTotalPrice.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003072924_RenameTotalToTotalPrice.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251003072924_RenameTotalToTotalPrice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:29:24.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20251003071312_AddTotalAndCreatedAtToOrders.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003071312_AddTotalAndCreatedAtToOrders.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251003071312_AddTotalAndCreatedAtToOrders.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251003071312_AddTotalAndCreatedAtToOrders.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251003071312_AddTotalAndCreatedAtToOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:13:12.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T10:12:46.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20251001083758_AddOrderColumns.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251001083758_AddOrderColumns.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20251001083758_AddOrderColumns.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20251001083758_AddOrderColumns.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20251001083758_AddOrderColumns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:37:58.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "OrderResponse.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderResponse.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\OrderResponse.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\OrderResponse.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\OrderResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:23:21.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateOrderStatusRequest.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\UpdateOrderStatusRequest.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\UpdateOrderStatusRequest.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\UpdateOrderStatusRequest.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\UpdateOrderStatusRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T07:49:21.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:56:41.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20250925114817_AddMessageTable.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250925114817_AddMessageTable.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250925114817_AddMessageTable.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250925114817_AddMessageTable.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250925114817_AddMessageTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:48:18.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:00:14.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:00:10.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20250925121446_AddChatSessionAndMessages.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250925121446_AddChatSessionAndMessages.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250925121446_AddChatSessionAndMessages.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250925121446_AddChatSessionAndMessages.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250925121446_AddChatSessionAndMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:14:46.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20250925115422_AddChatSessionSupport.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250925115422_AddChatSessionSupport.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250925115422_AddChatSessionSupport.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250925115422_AddChatSessionSupport.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250925115422_AddChatSessionSupport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T11:54:22.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\Cart.cs",
+              "RelativeToolTip": "ECommerce\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:15:45.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ECommerce\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "ECommerce\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:08:04.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20250919064616_UpdateCategories.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250919064616_UpdateCategories.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250919064616_UpdateCategories.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250919064616_UpdateCategories.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250919064616_UpdateCategories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T06:46:16.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20250916064632_AddStatusToProduct.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250916064632_AddStatusToProduct.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250916064632_AddStatusToProduct.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250916064632_AddStatusToProduct.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250916064632_AddStatusToProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:46:32.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250913072611_Uhfuyfy.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250913072611_Uhfuyfy.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250913072611_Uhfuyfy.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250913072611_Uhfuyfy.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250913072611_Uhfuyfy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:26:11.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20250913070050_UpdateProductModel.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250913070050_UpdateProductModel.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250913070050_UpdateProductModel.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250913070050_UpdateProductModel.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250913070050_UpdateProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T07:00:50.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\User.cs",
+              "RelativeToolTip": "ECommerce\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T08:13:54.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CartItems.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\CartItems.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\CartItems.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\CartItems.cs",
+              "RelativeToolTip": "ECommerce\\Models\\CartItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T06:49:01.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SignupRequest.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\SignupRequest.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\SignupRequest.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\SignupRequest.cs",
+              "RelativeToolTip": "ECommerce\\Models\\SignupRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:27:27.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "ECommerce\\Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T08:01:56.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:21:24.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250902091920_InitialCrkvjner.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250902091920_InitialCrkvjner.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Migrations\\20250902091920_InitialCrkvjner.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Migrations\\20250902091920_InitialCrkvjner.cs",
+              "RelativeToolTip": "ECommerce\\Migrations\\20250902091920_InitialCrkvjner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:19:21.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ECommerce\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\apex\\source\\repos\\ECommerce\\ECommerce\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ECommerce\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T08:02:48.142Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

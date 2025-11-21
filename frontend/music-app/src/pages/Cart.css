@@ -1,0 +1,264 @@
+/* =========================
+   Hero Section / Breadcrumbs
+========================= */
+.hero-area {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  padding: 60px 0;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-caption h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.breadcrumb {
+  background: none;
+  margin: 0;
+  padding: 0;
+}
+
+.breadcrumb a {
+  color: #f8f9fa;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   Cart Area / Table
+========================= */
+.cart_area {
+  padding: 70px 0;
+}
+
+.cart_inner .table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cart_inner table th {
+  padding: 18px;
+  text-align: center;
+  background: #f8f9fa;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.cart_inner table td {
+  padding: 18px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.cart_inner img {
+  width: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.cart_inner img:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   Quantity Controls
+========================= */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.quantity-controls button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #f0f0f0;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.quantity-controls button:hover {
+  background: #ddd;
+}
+
+.quantity-controls span {
+  min-width: 30px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn {
+  padding: 12px 25px;
+  border: none;
+  background: #007bff;
+  color: #fff !important;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+.checkout-btn {
+  background: #28a745;
+}
+
+.checkout-btn:hover {
+  background: #218838;
+}
+
+.clear-btn {
+  background: #dc3545;
+}
+
+.clear-btn:hover {
+  background: #c82333;
+}
+
+/* =========================
+   Shipping / Extra Section
+========================= */
+.shipping_box {
+  text-align: left;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.shipping_box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+}
+
+.shipping_box ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.shipping_box select,
+.shipping_box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* =========================
+   Cart Actions / Buttons
+========================= */
+.cart-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.cart-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 100px 0;
+}
+
+.cart-empty h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 992px) {
+  .hero-caption h2 {
+    font-size: 32px;
+  }
+
+  .cart_inner img {
+    width: 70px;
+  }
+
+  .cart_inner table th,
+  .cart_inner table td {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart_inner .table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .quantity-controls {
+    gap: 4px;
+  }
+
+  .hero-caption h2 {
+    font-size: 26px;
+  }
+
+  .cart-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cart-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-area {
+    padding: 40px 0;
+  }
+
+  .cart_area {
+    padding: 40px 0;
+  }
+}

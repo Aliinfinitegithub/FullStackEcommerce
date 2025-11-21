@@ -1,0 +1,9 @@
+# React frontend
+frontend/node_modules/
+frontend/.env
+
+# ASP.NET backend
+backend/bin/
+backend/obj/
+backend/appsettings.json
+backend/appsettings.Development.json
